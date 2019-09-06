@@ -1,0 +1,1 @@
+A Termux tool for hack android
